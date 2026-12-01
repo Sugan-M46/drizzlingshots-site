@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drizzling Shots</title>
+<meta name="description" content="Portrait, baby, maternity and cultural photography in Etobicoke and across the GTA. Golden-hour sessions, studio portraits and family milestones. Book on Instagram.">
+<meta name="theme-color" content="#0f0e0d">
+<link rel="canonical" href="https://drizzlingshots.ca/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Drizzling Shots | Portrait photography in Etobicoke">
+<meta property="og:description" content="Portrait, baby, maternity and cultural photography across the GTA. Book on Instagram.">
+<meta property="og:image" content="https://drizzlingshots.ca/photos/vintage-car-hero.jpg">
+<meta property="og:url" content="https://drizzlingshots.ca/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Photographer","name":"Drizzling Shots","url":"https://drizzlingshots.ca","image":"https://drizzlingshots.ca/photos/vintage-car-hero.jpg","areaServed":["Etobicoke","Toronto","Mississauga"],"address":{"@type":"PostalAddress","addressLocality":"Etobicoke","addressRegion":"ON","addressCountry":"CA"},"sameAs":["https://www.instagram.com/drizzling_shots"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* Layout: a full-bleed portrait opens the page, then an uninterrupted gallery, a plain price list, and one booking action. */
+:root {
+  color-scheme: dark;
+  --bg: #0f0e0d;
+  --surface: #1a1816;
+  --fg: #f3ece3;
+  --muted: #b4a89b;
+  --accent: #e89646;
+  --accent-ink: #1a110a;
+  --line: #34302c;
+  --font-display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+[hidden] { display: none !important; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+}
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.08; margin: 0; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 5vw, 3.1rem); }
+p { margin: 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 1.4rem;
+  border-radius: 999px; border: 1px solid var(--accent);
+  font: 600 0.95rem var(--font-body); text-decoration: none; cursor: pointer;
+  transition: background-color .2s, color .2s, border-color .2s;
+}
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: #f2a85f; border-color: #f2a85f; }
+.btn-ghost { background: transparent; color: var(--fg); border-color: rgba(243, 236, 227, 0.45); }
+.btn-ghost:hover { border-color: var(--fg); }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* Hero */
+.hero { position: relative; min-height: clamp(540px, 70vw, 780px); display: flex; flex-direction: column; justify-content: space-between; isolation: isolate; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; z-index: -2; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(15,14,13,0.94) 0%, rgba(15,14,13,0.55) 38%, rgba(15,14,13,0.12) 70%, rgba(15,14,13,0.5) 100%); }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; }
+.brand { font-family: var(--font-display); font-size: 1.5rem; text-decoration: none; letter-spacing: 0.01em; }
+.nav-links { display: flex; align-items: center; gap: 1.5rem; font-size: 0.92rem; }
+.nav-links a { text-decoration: none; color: rgba(243, 236, 227, 0.88); }
+.nav-links a:hover { color: var(--fg); }
+@media (max-width: 640px) { .nav-links a:not(.btn) { display: none; } }
+.nav .btn { min-height: 40px; padding: 0 1.1rem; font-size: 0.88rem; }
+.hero-copy { padding-block: 2rem 3rem; }
+.hero h1 { font-size: clamp(2.6rem, 8vw, 5.4rem); max-width: 14ch; margin-bottom: 1rem; }
+.hero h1 em { color: var(--accent); font-style: italic; }
+.hero .lede { max-width: 46ch; color: rgba(243, 236, 227, 0.9); font-size: clamp(1rem, 2.4vw, 1.15rem); margin-bottom: 1.5rem; }
+
+/* Holiday strip */
+.strip { background: var(--accent); color: var(--accent-ink); }
+.strip .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 0.9rem; font-weight: 500; }
+.strip strong { font-weight: 700; }
+.strip a { font-weight: 700; }
+
+/* Sections */
+.section { padding-block: clamp(3.5rem, 9vw, 6.5rem); }
+.section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 0.75rem 2rem; margin-bottom: 2rem; }
+.section-head p { color: var(--muted); max-width: 44ch; }
+
+/* Gallery */
+.gallery { column-count: 2; column-gap: 12px; }
+@media (min-width: 820px) { .gallery { column-count: 3; column-gap: 16px; } }
+.gallery figure { margin: 0 0 12px; break-inside: avoid; }
+@media (min-width: 820px) { .gallery figure { margin-bottom: 16px; } }
+.gallery button { display: block; width: 100%; padding: 0; border: 0; background: var(--surface); cursor: zoom-in; border-radius: 6px; overflow: hidden; }
+.gallery img { width: 100%; height: auto; transition: transform .5s ease, opacity .3s; }
+.gallery button:hover img { transform: scale(1.025); }
+
+/* Price list */
+.band { background: var(--surface); }
+.menu { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.menu li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 1.15rem; border-bottom: 1px solid var(--line); }
+.menu .name { font-family: var(--font-display); font-size: clamp(1.5rem, 3.4vw, 2rem); line-height: 1.15; }
+.menu .detail { color: var(--muted); font-size: 0.92rem; margin-top: 0.15rem; }
+.menu .price { font-family: var(--font-display); font-size: clamp(1.5rem, 3.4vw, 2rem); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.menu .price small { font-family: var(--font-body); font-size: 0.8rem; color: var(--muted); margin-left: 0.2rem; }
+.menu li > div:first-child { flex: 1 1 14rem; min-width: 0; }
+.menu .price { margin-left: auto; }
+.fineprint { margin-top: 1.5rem; display: grid; gap: 0.5rem; color: var(--muted); font-size: 0.92rem; max-width: 70ch; }
+
+/* How it works */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); counter-reset: step; }
+.steps li { counter-increment: step; border-top: 1px solid var(--line); padding-top: 1rem; }
+.steps li::before { content: counter(step); font-family: var(--font-display); font-size: 2rem; color: var(--accent); display: block; line-height: 1; margin-bottom: 0.6rem; }
+.steps h3 { font-size: 1.35rem; margin-bottom: 0.35rem; }
+.steps p { color: var(--muted); font-size: 0.95rem; }
+
+/* About + booking */
+.about { display: grid; gap: 1.5rem 4rem; grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 820px) { .about { grid-template-columns: 1fr 1.3fr; } }
+.about p + p { margin-top: 1rem; }
+.about p { color: rgba(243, 236, 227, 0.88); max-width: 56ch; }
+.book { text-align: center; }
+.book h2 { max-width: 16ch; margin-inline: auto; margin-bottom: 1rem; }
+.book p { color: var(--muted); max-width: 46ch; margin: 0 auto 1.75rem; }
+.book .actions { justify-content: center; }
+.book .phone { margin-top: 1.25rem; font-size: 0.95rem; color: var(--muted); user-select: all; }
+
+footer { border-top: 1px solid var(--line); padding-block: 2rem calc(2rem + env(safe-area-inset-bottom, 0px)); color: var(--muted); font-size: 0.9rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; }
+
+/* Lightbox */
+.lightbox {
+  position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center;
+  background: rgba(8, 7, 6, 0.95);
+  padding: calc(1rem + env(safe-area-inset-top, 0px)) max(1rem, env(safe-area-inset-right, 0px)) calc(1rem + env(safe-area-inset-bottom, 0px)) max(1rem, env(safe-area-inset-left, 0px));
+}
+.lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 4px; }
+.lb-btn { position: absolute; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(243, 236, 227, 0.4); background: rgba(15, 14, 13, 0.7); color: var(--fg); font-size: 1.4rem; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+.lb-btn:hover { border-color: var(--fg); }
+.lb-close { top: calc(0.75rem + env(safe-area-inset-top, 0px)); right: max(0.75rem, env(safe-area-inset-right, 0px)); }
+.lb-prev { left: max(0.75rem, env(safe-area-inset-left, 0px)); top: 50%; transform: translateY(-50%); }
+.lb-next { right: max(0.75rem, env(safe-area-inset-right, 0px)); top: 50%; transform: translateY(-50%); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="photos/vintage-car-hero.jpg" width="1400" height="933" alt="Young woman in a flowing white dress leaning on a vintage maroon car beside a tulip field at golden hour" fetchpriority="high">
+  <div class="wrap nav">
+    <a class="brand" href="#top" id="top">Drizzling Shots</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#sessions">Sessions</a>
+      <a class="btn btn-primary" href="#book">Book</a>
+    </nav>
+  </div>
+  <div class="wrap hero-copy">
+    <p class="eyebrow">Etobicoke &middot; Toronto &middot; the GTA</p>
+    <h1>Portraits in <em>good light</em></h1>
+    <p class="lede">Golden-hour sessions, dark studio portraits, newborns and family milestones, photographed in Etobicoke and across the GTA.</p>
+    <div class="actions">
+      <a class="btn btn-primary" data-dm href="https://ig.me/m/drizzling_shots" target="_blank" rel="noopener">Message me on Instagram</a>
+      <a class="btn btn-ghost" href="#sessions">Sessions &amp; prices</a>
+    </div>
+  </div>
+</header>
+
+<aside class="strip" aria-label="Current offer">
+  <div class="wrap">
+    <span><strong>Holiday mini sessions:</strong> 20 minutes, 10 edited photos, $149</span>
+    <a href="https://ig.me/m/drizzling_shots" target="_blank" rel="noopener">DM &ldquo;MINI&rdquo; to book</a>
+  </div>
+</aside>
+
+<main>
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Portfolio</p>
+          <h2 id="work-title">Recent work</h2>
+        </div>
+        <p>Tap a photo to see it larger.</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <section class="section band" id="sessions" aria-labelledby="sessions-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Sessions</p>
+          <h2 id="sessions-title">What it costs</h2>
+        </div>
+        <p>Launch prices in Canadian dollars. Every session includes edited photos in a private online gallery.</p>
+      </div>
+      <ul class="menu">
+        <li><div><div class="name">Mini session</div><div class="detail">20 minutes &middot; 10 edited photos &middot; seasonal and holiday</div></div><div class="price">$149</div></li>
+        <li><div><div class="name">Portrait or graduation</div><div class="detail">45 minutes &middot; 20 edited photos</div></div><div class="price">$199</div></li>
+        <li><div><div class="name">Baby milestone</div><div class="detail">45 minutes &middot; 20 edited photos &middot; 6 months, first birthday, cake smash</div></div><div class="price">$229</div></li>
+        <li><div><div class="name">Maternity</div><div class="detail">1 hour at golden hour &middot; 25 edited photos</div></div><div class="price">$279</div></li>
+        <li><div><div class="name">Traditional &amp; cultural</div><div class="detail">1 hour &middot; 30 edited photos &middot; sarees, half-saree ceremonies, engagements</div></div><div class="price">$279</div></li>
+        <li><div><div class="name">Newborn at home</div><div class="detail">1.5 to 2 hours &middot; 25 edited photos &middot; wrapped and lifestyle poses</div></div><div class="price">$349</div></li>
+        <li><div><div class="name">Events</div><div class="detail">Baby showers and birthdays &middot; 2 hour minimum &middot; about 40 photos per hour</div></div><div class="price">$150<small>/ hour</small></div></li>
+      </ul>
+      <div class="fineprint">
+        <p>A $50 deposit by Interac e-Transfer holds your date and comes off the final price. The balance is due on the day of the session.</p>
+        <p>Galleries arrive within 7 days for mini sessions and 14 days for full sessions. Extra photos are $15 each.</p>
+        <p>Travel is free within Etobicoke and Mississauga. Elsewhere in the GTA adds $25.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Booking</p>
+          <h2 id="how-title">How it works</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><h3>Send a message</h3><p>Tell me what you have in mind and when. I reply with open dates.</p></li>
+        <li><h3>Hold your date</h3><p>Send the $50 deposit by e-Transfer and your session is booked.</p></li>
+        <li><h3>Come to the shoot</h3><p>I send a short guide on what to wear and how to prepare, a few days before.</p></li>
+        <li><h3>Get your gallery</h3><p>Your edited photos arrive in a private online gallery within 7 to 14 days.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">Drizzling Shots</h2>
+      </div>
+      <div>
+        <p>I'm a portrait photographer based in Etobicoke, Ontario. I photograph people: families, babies, couples, graduates and traditional celebrations.</p>
+        <p>My work ranges from tulip fields at sunset to dark studio portraits with a single warm light. Every photo is edited by hand to keep skin tones natural and the mood true to the day.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section book" id="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <p class="eyebrow">Book a session</p>
+      <h2 id="book-title">Let's plan your session</h2>
+      <p>The quickest way to book is a message on Instagram. Tell me the type of session and the dates that work for you.</p>
+      <div class="actions">
+        <a class="btn btn-primary" data-dm href="https://ig.me/m/drizzling_shots" target="_blank" rel="noopener">Message @drizzling_shots</a>
+        <a class="btn btn-ghost" id="text-btn" hidden>Text me</a>
+        <a class="btn btn-ghost" id="calendar-btn" target="_blank" rel="noopener" hidden>Pick a time</a>
+      </div>
+      <p class="phone" id="phone-line" hidden></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Drizzling Shots &middot; Etobicoke, Ontario</span>
+    <a href="https://www.instagram.com/drizzling_shots" target="_blank" rel="noopener">@drizzling_shots on Instagram</a>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-btn lb-close" type="button" aria-label="Close photo">&times;</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">&#8249;</button>
+  <img id="lb-img" alt="">
+  <button class="lb-btn lb-next" type="button" aria-label="Next photo">&#8250;</button>
+</div>
+
+<script>
+/* Edit these three lines to change how clients reach you. Leave a value empty to hide its button. */
+var SITE = {
+  phone: "416-565-1746",       // e.g. "416-555-0123" shows a "Text me" button and the number
+  bookingUrl: ""   // a Google Calendar booking page link shows a "Pick a time" button
+};
+
+var PHOTOS = [
+  { src: "photos/portrait-ember-wings.jpg", w: 933, h: 1400, alt: "Woman in a black dress with black feathered wings and a silver headpiece, lit by orange backlight" },
+  { src: "photos/tulips-bench.jpg", w: 933, h: 1400, alt: "Smiling woman seated on a bench behind blurred orange tulips against a deep blue sky" },
+  { src: "photos/baby-autumn-basket.jpg", w: 933, h: 1400, alt: "Baby in an orange floral outfit looking up from a wicker basket filled with autumn leaves" },
+  { src: "photos/saree-autumn.jpg", w: 933, h: 1400, alt: "Woman in a pink and gold saree seated on rocks beneath autumn trees" },
+  { src: "photos/car-smoke.jpg", w: 1400, h: 787, alt: "Woman sitting against the front of a white car in a cloud of white smoke on a snowy road" },
+  { src: "photos/maternity-silhouette.jpg", w: 1163, h: 1400, alt: "Silhouette of an expectant mother and her partner kissing her belly against a blue sunset sky" },
+  { src: "photos/newborn-hello-world.jpg", w: 1400, h: 956, alt: "Newborn in a floral wrap and bow sleeping on a white blanket beside a wooden hello world sign" },
+  { src: "photos/tulips-looking-back.jpg", w: 933, h: 1400, alt: "Girl in a white dress looking back over her shoulder, seated in a field of cream tulips at sunset" },
+  { src: "photos/sunset-car.jpg", w: 933, h: 1400, alt: "Woman in black standing beside a white car in front of bare trees at sunset" },
+  { src: "photos/child-tulips-running.jpg", w: 1400, h: 933, alt: "Smiling child in a white sweater running through yellow tulips" },
+  { src: "photos/portrait-moody.jpg", w: 933, h: 1400, alt: "Studio portrait of a woman in a black dress lit by a warm side light against a black background" },
+  { src: "photos/toddler-red-tulips.jpg", w: 933, h: 1400, alt: "Toddler in a yellow patterned outfit walking and smiling between rows of red tulips" }
+];
+
+(function () {
+  var gallery = document.getElementById("gallery");
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lb-img");
+  var current = 0, lastFocus = null;
+
+  PHOTOS.forEach(function (p, i) {
+    var fig = document.createElement("figure");
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.setAttribute("aria-label", "View larger: " + p.alt);
+    var img = document.createElement("img");
+    img.src = p.src; img.width = p.w; img.height = p.h; img.alt = p.alt;
+    img.loading = "lazy"; img.decoding = "async";
+    btn.appendChild(img);
+    btn.addEventListener("click", function () { openAt(i); });
+    fig.appendChild(btn);
+    gallery.appendChild(fig);
+  });
+
+  function openAt(i) {
+    current = i;
+    lbImg.src = PHOTOS[i].src;
+    lbImg.alt = PHOTOS[i].alt;
+    if (lb.hidden) { lastFocus = document.activeElement; }
+    lb.hidden = false;
+    document.body.style.overflow = "hidden";
+    lb.querySelector(".lb-close").focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) { lastFocus.focus(); }
+  }
+  function step(d) { openAt((current + d + PHOTOS.length) % PHOTOS.length); }
+
+  lb.querySelector(".lb-close").addEventListener("click", closeLb);
+  lb.querySelector(".lb-prev").addEventListener("click", function () { step(-1); });
+  lb.querySelector(".lb-next").addEventListener("click", function () { step(1); });
+  lb.addEventListener("click", function (e) { if (e.target === lb) { closeLb(); } });
+  document.addEventListener("keydown", function (e) {
+    if (lb.hidden) { return; }
+    if (e.key === "Escape") { closeLb(); }
+    else if (e.key === "ArrowLeft") { step(-1); }
+    else if (e.key === "ArrowRight") { step(1); }
+  });
+
+  if (SITE.phone) {
+    var digits = SITE.phone.replace(/[^0-9+]/g, "");
+    var t = document.getElementById("text-btn");
+    t.href = "sms:" + digits; t.hidden = false;
+    var line = document.getElementById("phone-line");
+    line.textContent = "Text or call " + SITE.phone; line.hidden = false;
+  }
+  if (SITE.bookingUrl) {
+    var c = document.getElementById("calendar-btn");
+    c.href = SITE.bookingUrl; c.hidden = false;
+  }
+})();
+</script>
+</body>
+</html>
