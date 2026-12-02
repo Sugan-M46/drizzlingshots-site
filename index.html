@@ -123,6 +123,7 @@ p { margin: 0; }
 .menu .name { font-family: var(--font-display); font-size: clamp(1.5rem, 3.4vw, 2rem); line-height: 1.15; }
 .menu .detail { color: var(--muted); font-size: 0.92rem; margin-top: 0.15rem; }
 .menu .price { font-family: var(--font-display); font-size: clamp(1.5rem, 3.4vw, 2rem); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.menu .price small.from { margin: 0 0.3rem 0 0; }
 .menu .price small { font-family: var(--font-body); font-size: 0.8rem; color: var(--muted); margin-left: 0.2rem; }
 .menu li > div:first-child { flex: 1 1 14rem; min-width: 0; }
 .menu .price { margin-left: auto; }
@@ -192,7 +193,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <aside class="strip" aria-label="Current offer">
   <div class="wrap">
-    <span><strong>Holiday mini sessions:</strong> 20 minutes, 10 edited photos, $149</span>
+    <span><strong>Holiday mini sessions:</strong> 20 minutes, 10 edited photos, from $100 (final price depends on the session)</span>
     <a href="https://ig.me/m/drizzling_shots" target="_blank" rel="noopener">DM &ldquo;MINI&rdquo; to book</a>
   </div>
 </aside>
@@ -218,16 +219,16 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <p class="eyebrow">Sessions</p>
           <h2 id="sessions-title">What it costs</h2>
         </div>
-        <p>Launch prices in Canadian dollars. Every session includes edited photos in a private online gallery.</p>
+        <p>Starting prices in Canadian dollars; your final price depends on the session details. Every session includes edited photos in a private online gallery.</p>
       </div>
       <ul class="menu">
-        <li><div><div class="name">Mini session</div><div class="detail">20 minutes &middot; 10 edited photos &middot; seasonal and holiday</div></div><div class="price">$149</div></li>
-        <li><div><div class="name">Portrait or graduation</div><div class="detail">45 minutes &middot; 20 edited photos</div></div><div class="price">$199</div></li>
-        <li><div><div class="name">Baby milestone</div><div class="detail">45 minutes &middot; 20 edited photos &middot; 6 months, first birthday, cake smash</div></div><div class="price">$229</div></li>
-        <li><div><div class="name">Maternity</div><div class="detail">1 hour at golden hour &middot; 25 edited photos</div></div><div class="price">$279</div></li>
-        <li><div><div class="name">Traditional &amp; cultural</div><div class="detail">1 hour &middot; 30 edited photos &middot; sarees, half-saree ceremonies, engagements</div></div><div class="price">$279</div></li>
-        <li><div><div class="name">Newborn at home</div><div class="detail">1.5 to 2 hours &middot; 25 edited photos &middot; wrapped and lifestyle poses</div></div><div class="price">$349</div></li>
-        <li><div><div class="name">Events</div><div class="detail">Baby showers and birthdays &middot; 2 hour minimum &middot; about 40 photos per hour</div></div><div class="price">$150<small>/ hour</small></div></li>
+        <li><div><div class="name">Mini session</div><div class="detail">20 minutes &middot; 10 edited photos &middot; seasonal and holiday</div></div><div class="price"><small class="from">from</small>$100</div></li>
+        <li><div><div class="name">Portrait or graduation</div><div class="detail">45 minutes &middot; 20 edited photos</div></div><div class="price"><small class="from">from</small>$199</div></li>
+        <li><div><div class="name">Baby milestone</div><div class="detail">45 minutes &middot; 20 edited photos &middot; 6 months, first birthday, cake smash</div></div><div class="price"><small class="from">from</small>$229</div></li>
+        <li><div><div class="name">Maternity</div><div class="detail">1 hour at golden hour &middot; 25 edited photos</div></div><div class="price"><small class="from">from</small>$279</div></li>
+        <li><div><div class="name">Traditional &amp; cultural</div><div class="detail">1 hour &middot; 30 edited photos &middot; sarees, half-saree ceremonies, engagements</div></div><div class="price"><small class="from">from</small>$279</div></li>
+        <li><div><div class="name">Newborn at home</div><div class="detail">1.5 to 2 hours &middot; 25 edited photos &middot; wrapped and lifestyle poses</div></div><div class="price"><small class="from">from</small>$349</div></li>
+        <li><div><div class="name">Events</div><div class="detail">Baby showers and birthdays &middot; 2 hour minimum &middot; about 40 photos per hour</div></div><div class="price"><small class="from">from</small>$150<small>/ hour</small></div></li>
       </ul>
       <div class="fineprint">
         <p>A $50 deposit by Interac e-Transfer holds your date and comes off the final price. The balance is due on the day of the session.</p>
